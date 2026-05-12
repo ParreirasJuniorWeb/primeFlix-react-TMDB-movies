@@ -1,0 +1,84 @@
+/* Estilos Gerais do Projeto */
+@import url('https://fonts.cdnfonts.com/css/poppins');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    outline: none;
+    border: none;
+    overflow-x: hidden;
+}
+
+/* Variáveis para consistência */
+:root {
+    /*colors */
+    --color-50: #E7ECFE;
+    --color-100: #BBCBFC;
+    --color-200: #8FAAFA;
+    --color-300: #6388F8;
+    --color-400: #275BF5;
+    --color-500: #0B45F4;
+    --color-600: #0939C8;
+    --color-700: #072C9C;
+    --color-800: #052070;
+    --color-900: #031344;
+    --color-950: #010718;
+    /* color text, overlay and buttons background */
+    --primary-gradient: linear-gradient(135deg, #8FAAFA 0%, #052070 100%);
+    --bg-primary: #141414;
+    --bg-secondary: #181818;
+    --text-primary: #ffffff;
+    --text-secondary: #b3b3b3;
+    --accent: #0B45F4;
+    --card-hover: rgba(255, 255, 255, 0.1);
+}
+
+html {
+    scroll-behavior: smooth;
+    scrollbar-width: 25px;
+    scroll-padding-top: 25px;
+}
+
+::selection {
+    color: #fff;
+    background-color: var(--color-700);
+}
+
+/* Estilizando elementos do Scroll do navegador */
+
+/* Largura e altura da barra */
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+/* Trilha (fundo) */
+::-webkit-scrollbar-track {
+    background: #f0f0f0;
+}
+
+/* Polegar (parte que se move) */
+::-webkit-scrollbar-thumb {
+    background: var(--color-400);
+    border-radius: 6px;
+    border: 1px solid #f0f0f0;
+}
+
+/* Polegar ao passar o mouse */
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+    cursor: pointer;
+}
+
+body {
+    background-color: var(--color-950);
+    color: var(--color-50);
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 2px;
+    line-height: 45px;
+}
+
+/* Estilos Gerais do Projeto */

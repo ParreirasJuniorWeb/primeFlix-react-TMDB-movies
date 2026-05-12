@@ -1,0 +1,112 @@
+.movies-grid.favoriteMovies-wrapper {
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    min-height: 100vh;
+}
+
+.movies-list.favoriteMovies-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(200px, 1fr));
+}
+
+.movie-info.favorite-movie-details p {
+    margin-bottom: 1rem;
+    font-size: .8rem;
+}
+
+.delete-btn {
+    background-color: transparent;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    color: red;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+    color: darkred;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px darkred;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1170px) {
+    .movies-list.favoriteMovies-list {
+        margin: 0;
+        padding: 0;
+        gap: 0;
+        width: 100%;
+    }
+    .movie-card.favorite-movie-card {
+        width: 90%;
+    }
+}
+
+@media (max-width: 1125px) {
+    .movies-list.favoriteMovies-list {
+        grid-template-columns: repeat(3, minmax(200px, 1fr));
+    }
+
+    .favoriteMovies-wrapper {
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 1102px) {
+    .movies-list.favoriteMovies-list {
+        place-items: center;
+    }
+
+    .movie-card.favorite-movie-card {
+        text-align: center;
+        width: 80%;
+    }
+
+    .movies-list.favoriteMovies-list {
+        grid-template-columns: repeat(2, minmax(200px, 1fr));
+    }
+}
+
+@media (max-width: 1095px) {
+    .movies-list.favoriteMovies-list {
+        grid-template-columns: repeat(2, minmax(180px, 1fr));
+        place-items: center;
+        margin: 1rem 0;
+        padding: 0;
+        gap: 0;
+        width: 100%;
+    }
+}
+
+@media (max-width: 874px) {
+    .movies-list.favoriteMovies-list {
+        grid-template-columns: repeat(1, minmax(140px, 1fr));
+        gap: 1.8rem;
+    }
+
+    .movie-card.favorite-movie-card {
+        width: 100%;
+        gap: 1rem;
+    }
+
+    .movies-grid.favoriteMovies-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .movies-grid.favoriteMovies-wrapper h1 {
+        text-align: center;
+        width: 100%;
+    }
+}
